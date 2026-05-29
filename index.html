@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXUS | Performance & Branding Agency</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              darkBg: "#0A0A0A",
+              cardBg: "#121212",
+              accentBlue: "#06B6D4", // Alterado para o Azul Ciano/Elétrico solicitado pelo cliente
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-darkBg text-white font-sans antialiased selection:bg-white selection:text-black"
+  >
+    <!-- NAVBAR -->
+    <header
+      class="fixed top-0 left-0 w-full z-50 bg-darkBg/80 backdrop-blur-md border-b border-white/5"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between"
+      >
+        <div class="text-xl font-black tracking-widest text-white">NEXUS</div>
+        <nav
+          class="hidden md:flex items-center space-x-8 text-sm font-medium text-neutral-400"
+        >
+          <a href="#problema" class="hover:text-white transition">O Problema</a>
+          <a href="#metodologia" class="hover:text-white transition"
+            >Metodologia</a
+          >
+          <a href="#servicos" class="hover:text-white transition">Serviços</a>
+          <a href="#resultados" class="hover:text-white transition"
+            >Resultados</a
+          >
+        </nav>
+        <div>
+          <a
+            href="#contato"
+            class="inline-flex items-center justify-center px-4 py-2 text-xs font-semibold tracking-wide uppercase border border-white/20 rounded hover:bg-white hover:text-black transition duration-300"
+          >
+            Falar com Especialista &rarr;
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <!-- HERO SECTION -->
+    <section
+      class="relative pt-32 pb-24 md:pt-40 md:pb-32 overflow-hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+    >
+      <div
+        class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center"
+      >
+        <!-- Imagem na Esquerda (Retangular) -->
+        <div
+          class="lg:col-span-5 order-2 lg:order-1 flex justify-center w-full"
+        >
+          <div
+            class="relative w-full aspect-[4/3] rounded-xl bg-neutral-900 border border-neutral-800 overflow-hidden group"
+          >
+            <!-- Placeholder de Imagem com efeito gradiente premium -->
+            <div
+              class="absolute inset-0 bg-gradient-to-tr from-cyan-950/30 to-neutral-900 flex items-center justify-center"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1"
+                stroke="currentColor"
+                class="w-16 h-16 text-neutral-800 group-hover:text-cyan-500/50 transition duration-500"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="m2.25 15.75 5.159-5.159a2.25 2.25 0 0 1 3.182 0l5.159 5.159m-1.5-1.5 1.409-1.409a2.25 2.25 0 0 1 3.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5H3.75A1.5 1.5 0 0 0 2.25 6v12a1.5 1.5 0 0 0 1.5 1.5Zm10.5-11.25h.008v.008h-.008V6.75Zm.375 0a.375 text-cyan-400"
+                />
+              </svg>
+            </div>
+            <!-- Para usar uma imagem real depois, basta descomentar a linha abaixo: -->
+            <!-- <img src="sua-imagem.jpg" alt="Interface Nexus" class="w-full h-full object-cover"> -->
+          </div>
+        </div>
+
+        <!-- Copy Original na Direita -->
+        <div
+          class="lg:col-span-7 order-1 lg:order-2 space-y-6 text-center lg:text-left flex flex-col items-center lg:items-start"
+        >
+          <div
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-neutral-800 bg-neutral-900/50 text-xs text-neutral-400"
+          >
+            <span
+              class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"
+            ></span>
+            Agenda aberta para novos projetos
+          </div>
+
+          <h1
+            class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.1] text-white"
+          >
+            Sua empresa não precisa de mais likes. <br />
+            <span class="text-neutral-400 font-normal">Precisa de lucro.</span>
+          </h1>
+
+          <p
+            class="text-neutral-400 text-base sm:text-lg max-w-xl lg:max-w-none leading-relaxed"
+          >
+            Transformamos tráfego em receita e sites em máquinas de vendas. A
+            NEXUS é a parceira estratégica para quem cansou de promessas e quer
+            dominar o mercado.
+          </p>
+
+          <!-- Botão Único para Orçamento -->
+          <div class="pt-4 w-full sm:w-auto">
+            <a
+              href="#contato"
+              class="w-full sm:w-auto inline-flex items-center justify-center bg-white text-black px-8 py-4 rounded font-semibold text-sm hover:bg-neutral-200 transition duration-300 text-center shadow-lg shadow-white/5"
+            >
+              Solicitar Orçamento &nearr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-neutral-900 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" />
+
+    <!-- SEÇÃO: O PROBLEMA -->
+    <section id="problema" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div
+        class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-start"
+      >
+        <div class="lg:col-span-5 sticky top-28">
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">
+            O problema não é o mercado. <br />É a sua estratégia.
+          </h2>
+          <p class="text-neutral-400 text-sm sm:text-base leading-relaxed">
+            A maioria das empresas joga dinheiro fora todos os dias com agências
+            que focam em métricas de vaidade. Se você se identifica com os
+            pontos ao lado, nós precisamos conversar.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 space-y-4">
+          <!-- Card 1 -->
+          <div
+            class="p-6 rounded-lg bg-cardBg border border-neutral-900 flex gap-4 items-start"
+          >
+            <div class="text-cyan-500 mt-1">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="2"
+                stroke="currentColor"
+                class="w-5 h-5"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 9v3.75m9-.75a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 3.75h.008v.008H12v-.008Z"
+                />
+              </svg>
+            </div>
+            <div>
+              <h4 class="font-semibold text-base mb-1">
+                Marketing sem Retorno (ROI)
+              </h4>
+              <p class="text-neutral-400 text-sm leading-relaxed">
+                Você investe em anúncios, mas não vê o dinheiro voltar para o
+                caixa da empresa.
+              </p>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div
+            class="p-6 rounded-lg bg-cardBg border border-neutral-900 flex gap-4 items-start"
+          >
+            <div class="text-cyan-500 mt-1">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="2"
+                stroke="currentColor"
+                class="w-5 h-5"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 9v3.75m9-.75a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 3.75h.008v.008H12v-.008Z"
+                />
+              </svg>
+            </div>
+            <div>
+              <h4 class="font-semibold text-base mb-1">Site Invisível</h4>
+              <p class="text-neutral-400 text-sm leading-relaxed">
+                Seu site é bonito, mas não converte visitantes em leads
+                qualificados ou vendas.
+              </p>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div
+            class="p-6 rounded-lg bg-cardBg border border-neutral-900 flex gap-4 items-start"
+          >
+            <div class="text-cyan-500 mt-1">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="2"
+                stroke="currentColor"
+                class="w-5 h-5"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 9v3.75m9-.75a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 3.75h.008v.008H12v-.008Z"
+                />
+              </svg>
+            </div>
+            <div>
+              <h4 class="font-semibold text-base mb-1">
+                Concorrentes Menores na Frente
+              </h4>
+              <p class="text-neutral-400 text-sm leading-relaxed">
+                Empresas com produtos inferiores ao seu estão vendendo mais
+                porque têm um marketing melhor.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO: ECOSSISTEMA -->
+    <section
+      id="servicos"
+      class="py-20 bg-neutral-950 border-y border-neutral-900"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <span
+            class="text-xs uppercase tracking-widest text-neutral-500 font-semibold block mb-2"
+            >O que entregamos</span
+          >
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">
+            Ecossistema de Growth Completo
+          </h2>
+          <p class="text-neutral-400 text-sm sm:text-base">
+            Não vendemos "pacotes de posts". Vendemos infraestrutura digital e
+            aquisição de clientes.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Grid Item 1 -->
+          <div
+            class="p-8 rounded-xl bg-cardBg border border-neutral-900 hover:border-neutral-800 transition"
+          >
+            <div
+              class="w-10 h-10 rounded bg-neutral-900 flex items-center justify-center mb-6 text-neutral-400"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="w-5 h-5"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M2.25 18 9 11.25l4.306 4.306a11.95 11.95 0 0 1 5.814-5.518l2.74-1.22m0 0-5.94-2.281m5.94 2.28-2.28 5.941"
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Tráfego Pago & Performance</h3>
+            <p class="text-neutral-400 text-sm leading-relaxed">
+              Gestão estratégica de anúncios (Meta Ads, Google Ads, LinkedIn).
+              Deixamos de tratar mídia como gasto e passamos a gerir como
+              investimento financeiro com foco em CPA e ROAS.
+            </p>
+          </div>
+
+          <!-- Grid Item 2 -->
+          <div
+            class="p-8 rounded-xl bg-cardBg border border-neutral-900 hover:border-neutral-800 transition"
+          >
+            <div
+              class="w-10 h-10 rounded bg-neutral-900 flex items-center justify-center mb-6 text-neutral-400"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="w-5 h-5"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M10.5 1.5H8.25A2.25 2.25 0 0 0 6 3.75v16.5a2.25 2.25 0 0 0 2.25 2.25h7.5A2.25 2.25 0 0 0 18 20.25V3.75a2.25 2.25 0 0 0-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3"
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Sites de Alta Conversão</h3>
+            <p class="text-neutral-400 text-sm leading-relaxed">
+              Design ultra-rápido, responsivo e arquitetado com psicologia de
+              consumo para transformar visitantes em leads.
+            </p>
+          </div>
+
+          <!-- Grid Item 3 -->
+          <div
+            class="p-8 rounded-xl bg-cardBg border border-neutral-900 hover:border-neutral-800 transition"
+          >
+            <div
+              class="w-10 h-10 rounded bg-neutral-900 flex items-center justify-center mb-6 text-neutral-400"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="w-5 h-5"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Branding & Posicionamento</h3>
+            <p class="text-neutral-400 text-sm leading-relaxed">
+              Construção de autoridade. Transformamos sua empresa na opção óbvia
+              e premium do mercado, eliminando a guerra de preços.
+            </p>
+          </div>
+
+          <!-- Grid Item 4 -->
+          <div
+            class="p-8 rounded-xl bg-cardBg border border-neutral-900 hover:border-neutral-800 transition"
+          >
+            <div
+              class="w-10 h-10 rounded bg-neutral-900 flex items-center justify-center mb-6 text-neutral-400"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="w-5 h-5"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M10.5 6a7.5 7.5 0 1 0 7.5 7.5h-7.5V6Z"
+                />
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M13.5 10.5H21A7.5 7.5 0 0 0 13.5 3v7.5Z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold mb-2">Otimização de Vendas (CRO)</h3>
+            <p class="text-neutral-400 text-sm leading-relaxed">
+              Não basta gerar o lead, é preciso vender. Analisamos o funil de
+              vendas, implementamos automações e treinamos o comercial para
+              fechar mais.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO: POR QUE A NEXUS LEDERA -->
+    <section
+      id="metodologia"
+      class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+    >
+      <div
+        class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center"
+      >
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-6">
+            Por que a NEXUS lidera?
+          </h2>
+          <p class="text-neutral-400 text-sm sm:text-base mb-8">
+            Enquanto agências tradicionais focam na entrega de tarefas, nós
+            focamos na entrega de resultados de negócio.
+          </p>
+
+          <div class="space-y-6">
+            <div class="flex gap-4">
+              <div class="text-white mt-1">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke="currentColor"
+                  class="w-5 h-5"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="m4.5 12.75 6 6 9-13.5"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-sm sm:text-base mb-1">
+                  Estratégia antes da execução
+                </h4>
+                <p class="text-neutral-400 text-xs sm:text-sm">
+                  Não abrimos o gerenciador de anúncios antes de entender seu
+                  modelo de negócio.
+                </p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <div class="text-white mt-1">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke="currentColor"
+                  class="w-5 h-5"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="m4.5 12.75 6 6 9-13.5"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-sm sm:text-base mb-1">
+                  Decisões baseadas em dados
+                </h4>
+                <p class="text-neutral-400 text-xs sm:text-sm">
+                  Achismo não tem vez. Cada movimento é pautado por análise
+                  métrica.
+                </p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <div class="text-white mt-1">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke="currentColor"
+                  class="w-5 h-5"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="m4.5 12.75 6 6 9-13.5"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-sm sm:text-base mb-1">
+                  Transparência Radical
+                </h4>
+                <p class="text-neutral-400 text-xs sm:text-sm">
+                  Relatórios que você entende. Você saberá exatamente para onde
+                  vai cada centavo.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tabela comparativa -->
+        <div
+          class="bg-cardBg border border-neutral-900 rounded-xl overflow-hidden p-6 sm:p-8"
+        >
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-neutral-800">
+                <th class="pb-4 font-normal text-neutral-500">
+                  Outras Agências
+                </th>
+                <th class="pb-4 font-bold text-white text-right">NEXUS</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-neutral-900 text-neutral-400">
+              <tr>
+                <td class="py-4">Foco em Likes/Seguidores</td>
+                <td class="py-4 font-semibold text-white text-right">
+                  Foco em Vendas/Leads
+                </td>
+              </tr>
+              <tr>
+                <td class="py-4">Relatórios complexos</td>
+                <td class="py-4 font-semibold text-white text-right">
+                  Dashboards em Tempo Real
+                </td>
+              </tr>
+              <tr>
+                <td class="py-4">Atendimento lento</td>
+                <td class="py-4 font-semibold text-white text-right">
+                  Suporte Consultivo
+                </td>
+              </tr>
+              <tr>
+                <td class="py-4">"Faz tudo" genérico</td>
+                <td class="py-4 font-semibold text-white text-right">
+                  Especialistas por área
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO: RESULTADOS -->
+    <section
+      id="resultados"
+      class="py-20 bg-neutral-950 border-t border-neutral-900"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">
+            Resultados que falam por si
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Depoimento 1 -->
+          <div
+            class="p-8 rounded-xl bg-cardBg border border-neutral-900 flex flex-col justify-between"
+          >
+            <p class="text-sm sm:text-base text-neutral-300 italic mb-6">
+              "A NEXUS reestruturou toda nossa operation digital. Em 3 meses,
+              dobramos nosso faturamento com o mesmo budget de mídia."
+            </p>
+            <div>
+              <h5 class="font-bold text-sm text-white">Carlos Mendes</h5>
+              <p class="text-xs text-neutral-500">CEO, FinTech Solution</p>
+            </div>
+          </div>
+
+          <!-- Estatística Destaque / Depoimento 2 -->
+          <div
+            class="p-8 rounded-xl bg-neutral-900 border border-neutral-800 flex flex-col justify-between relative overflow-hidden"
+          >
+            <div>
+              <div class="text-4xl sm:text-5xl font-black text-cyan-400 mb-2">
+                +420%
+              </div>
+              <p
+                class="text-xs uppercase tracking-wider text-neutral-400 font-semibold mb-6"
+              >
+                Aumento de leads qualificados no primeiro trimestre.
+              </p>
+            </div>
+            <div class="pt-6 border-t border-neutral-800">
+              <p class="text-xs text-neutral-300 italic mb-4">
+                "Finalmente uma agência que entende de business, não só de
+                design. O site novo converte absurdamente bem."
+              </p>
+              <h5 class="font-bold text-sm text-white">Ana Souza</h5>
+              <p class="text-xs text-neutral-500">
+                Diretora de Marketing, Construtora Viver
+              </p>
+            </div>
+          </div>
+
+          <!-- Depoimento 3 -->
+          <div
+            class="p-8 rounded-xl bg-cardBg border border-neutral-900 flex flex-col justify-between"
+          >
+            <p class="text-sm sm:text-base text-neutral-300 italic mb-6">
+              "Eles não executam apenas o que pedimos, eles trazem a estratégia
+              que precisamos. É um braço direito da empresa."
+            </p>
+            <div>
+              <h5 class="font-bold text-sm text-white">Roberto Lima</h5>
+              <p class="text-xs text-neutral-500">Fundador, E-commerce Tech</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO: QUALIFICAÇÃO E FORMULÁRIO DE CAPTURA INTEGRADO -->
+    <section id="contato" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24">
+        <!-- Para quem é / Não é -->
+        <div class="space-y-8 flex flex-col justify-center">
+          <div>
+            <h4
+              class="text-xs uppercase tracking-widest text-neutral-500 font-bold mb-4"
+            >
+              Para quem é a NEXUS?
+            </h4>
+            <ul class="space-y-3 text-sm text-neutral-300">
+              <li class="flex items-center gap-3">
+                <span class="text-cyan-500">&checkmark;</span> Empresas que já
+                faturam e querem escalar.
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-cyan-500">&checkmark;</span> Negócios que
+                entendem marketing como investimento.
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-cyan-500">&checkmark;</span> Quem busca
+                parceiros de longo prazo.
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4
+              class="text-xs uppercase tracking-widest text-neutral-500 font-bold mb-4"
+            >
+              Para quem NÃO é?
+            </h4>
+            <ul class="space-y-3 text-sm text-neutral-400">
+              <li class="flex items-center gap-3">
+                <span class="text-neutral-600">&times;</span> Quem procura o
+                "mais barato" do mercado.
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-neutral-600">&times;</span> Quem quer fórmulas
+                mágicas de enriquecimento rápido.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Formulário Embutido de Qualificação B2B solicitado pelo cliente -->
+        <div
+          class="bg-cardBg border border-neutral-900 rounded-xl p-6 sm:p-8 flex flex-col justify-center"
+        >
+          <h3 class="text-2xl sm:text-3xl font-bold mb-2">
+            Vamos escalar sua empresa?
+          </h3>
+          <p class="text-neutral-400 text-xs sm:text-sm mb-6 leading-relaxed">
+            Agende um diagnóstico estratégico preenchendo as informações abaixo.
+          </p>
+
+          <form class="space-y-4 mb-6">
+            <div>
+              <label
+                class="block text-xs uppercase tracking-wider text-neutral-400 mb-1.5 font-semibold"
+                >Seu Nome</label
+              >
+              <input
+                type="text"
+                placeholder="Ex: João Silva"
+                class="w-full bg-neutral-950 border border-neutral-800 rounded p-3 text-sm text-white placeholder-neutral-600 focus:outline-none focus:border-cyan-500 transition"
+              />
+            </div>
+            <div>
+              <label
+                class="block text-xs uppercase tracking-wider text-neutral-400 mb-1.5 font-semibold"
+                >E-mail Corporativo</label
+              >
+              <input
+                type="email"
+                placeholder="Ex: joao@suaempresa.com"
+                class="w-full bg-neutral-950 border border-neutral-800 rounded p-3 text-sm text-white placeholder-neutral-600 focus:outline-none focus:border-cyan-500 transition"
+              />
+            </div>
+            <div>
+              <label
+                class="block text-xs uppercase tracking-wider text-neutral-400 mb-1.5 font-semibold"
+                >Faturamento Mensal Atual</label
+              >
+              <select
+                class="w-full bg-neutral-950 border border-neutral-800 rounded p-3 text-sm text-neutral-400 focus:outline-none focus:border-cyan-500 transition"
+              >
+                <option selected disabled>Selecione uma faixa</option>
+                <option>Até R$ 50 mil / mês</option>
+                <option>De R$ 50 mil a R$ 200 mil / mês</option>
+                <option>De R$ 200 mil a R$ 500 mil / mês</option>
+                <option>Acima de R$ 500 mil / mês</option>
+              </select>
+            </div>
+            <div>
+              <label
+                class="block text-xs uppercase tracking-wider text-neutral-400 mb-1.5 font-semibold"
+                >WhatsApp com DDD</label
+              >
+              <input
+                type="tel"
+                placeholder="(00) 00000-0000"
+                class="w-full bg-neutral-950 border border-neutral-800 rounded p-3 text-sm text-white placeholder-neutral-600 focus:outline-none focus:border-cyan-500 transition"
+              />
+            </div>
+
+            <button
+              type="submit"
+              class="w-full bg-white text-black font-semibold p-4 rounded text-sm hover:bg-neutral-200 transition duration-300 shadow-lg"
+            >
+              Enviar Informações e Agendar &rarr;
+            </button>
+          </form>
+
+          <div class="relative flex py-2 items-center">
+            <div class="flex-grow border-t border-neutral-900"></div>
+            <span
+              class="flex-shrink mx-4 text-[10px] text-neutral-600 uppercase tracking-widest font-semibold"
+              >Ou fale direto</span
+            >
+            <div class="flex-grow border-t border-neutral-900"></div>
+          </div>
+
+          <div class="mt-4 flex gap-3">
+            <a
+              href="https://wa.me/seunumero"
+              target="_blank"
+              class="flex-1 flex items-center justify-center gap-2 bg-emerald-600/10 border border-emerald-500/20 hover:bg-emerald-600/20 text-emerald-400 font-medium p-3 rounded text-xs transition"
+            >
+              WhatsApp
+            </a>
+            <a
+              href="mailto:contato@nexus.com"
+              class="flex-1 flex items-center justify-center bg-neutral-950 border border-neutral-800 hover:bg-neutral-900 text-neutral-400 font-medium p-3 rounded text-xs transition"
+            >
+              E-mail
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-neutral-950 py-8 bg-neutral-950">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-600"
+      >
+        <div>
+          <span class="text-white font-bold tracking-wider mr-2">NEXUS</span>
+          Performance & Branding Agency
+        </div>
+        <div>&copy; 2026 NEXUS Agência. Todos os direitos reservados.</div>
+      </div>
+    </footer>
+  </body>
+</html>
